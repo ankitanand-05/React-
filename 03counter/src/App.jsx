@@ -252,3 +252,55 @@ function App() {
 }
 
 export default App
+
+
+
+/*      React Hook : useState()
+
+Understate the statement 
+
+            const [count, setCount] = useState(0)       ==> destructuring ho rha hai array ka 
+
+ -->. useState() an array return karta hai, jisme exactly two elements hote hain:
+
+useState(0) an array return karta hai, jisme exactly two elements hote hain:
+[
+  0,
+  function setState() { ... }
+]
+
+- First element: Current state value (0)
+- Second element: State update karne wala function.
+
+JavaScript mein array destructuring hoti hai:
+const arr = [10, 20];
+
+const [a, b] = arr;
+
+console.log(a); // 10
+console.log(b); // 20
+
+Yahan:
+- a ko array ka first element mila.
+- b ko array ka second element mila.
+Exactly same concept useState() mein apply hota hai.
+
+const [count, setCount] = useState(0);
+
+Internally conceptually:
+const result = useState(0);
+const count = result[0];
+const setCount = result[1];
+
+
+Destructuring of Object:
+
+Agar object hota toh destructuring kuch aisi hoti:
+const user = {
+  name: "Anand",
+  age: 21
+};
+
+const { name, age } = user;
+
+*/
